@@ -1,0 +1,31 @@
+{
+  "name": "@commandagi/gcs-core",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Geometric constraint solving for CommandAGI sketches: FreeCAD's PlaneGCS (WASM) as @commandagi/2d-core' ConstraintBackend, with one browser loader and one Node loader.",
+  "type": "module",
+  "sideEffects": false,
+  "exports": {
+    ".": "./src/index.ts",
+    "./node": "./src/node.ts"
+  },
+  "scripts": {
+    "typecheck": "tsc --noEmit",
+    "test": "node --import tsx --test \"src/**/*.test.ts\"",
+    "clean": "rm -rf dist .turbo *.tsbuildinfo"
+  },
+  "dependencies": {
+    "@commandagi/2d-core": "workspace:*",
+    "@salusoft89/planegcs": "1.1.7"
+  },
+  "devDependencies": {
+    "@types/node": "^22.0.0",
+    "tsx": "^4.19.2",
+    "typescript": "^5.7.2"
+  },
+  "license": "LGPL-2.1-or-later",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/CommandAGI/commandagi-gcs-core.git"
+  }
+}
